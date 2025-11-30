@@ -1,0 +1,336 @@
+/* Headeris */
+.header-pilnas {
+  width: 100%;
+  max-width: 1920px;
+  height: 69px;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header-trys-mygtukai {
+  display: flex;
+  flex-direction: row;
+}
+
+.keliauk-kartu button,
+.header-trys-mygtukai button {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #1b6bed;
+  margin: 20px;
+  background-color: white;
+  border: none;
+  outline: none;
+}
+.keliauk-kartu {
+  margin-top: 5px;
+}
+
+/* Main kontaktai */
+.atrask-lietuva-is-naujo {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 1920px;
+  height: 250px;
+  background-image: url(kontaktai-background.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0 auto;
+}
+/* KONTAKTAI */
+
+.uzrasas p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: white;
+  padding-left: 100px;
+}
+
+/* Kontaktų turinys */
+.kontaktai-turinys {
+  width: 100%;
+  max-width: 1920px;
+  height: 1200px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+.kontaktu-skiltis-ir-rekvizitu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 780px;
+  height: 391px;
+}
+.zemelapis {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(zemelapis.png);
+  width: 780px;
+  height: 320px;
+  margin: 10px;
+}
+
+.tel-nr {
+  width: 150px;
+  height: 53px;
+}
+.info-kartu {
+  margin: 10px;
+  display: flex;
+}
+.info-kartu img {
+  width: 20px;
+  padding-right: 5px;
+}
+
+.forma-konteineris {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  background-color: #f7f9fb;
+  padding: 30px;
+  margin-top: 40px;
+}
+
+.forma-konteineris h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.kontaktine-forma {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.kontaktine-forma label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: -5px;
+  text-transform: uppercase;
+}
+
+.kontaktine-forma input[type="text"],
+.kontaktine-forma input[type="tel"],
+.kontaktine-forma input[type="email"],
+.kontaktine-forma textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+  resize: vertical;
+}
+
+.kontaktine-forma input:focus,
+.kontaktine-forma textarea:focus {
+  border-color: #1b6bed;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(27, 107, 237, 0.1);
+}
+
+.siusti-mygtukas {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  width: 200px;
+  background: linear-gradient(90deg, #1b6bed 0%, #00b4d8 100%);
+}
+
+/* Footeris */
+.footeris-visas {
+  background-color: #11224d;
+  width: 100%;
+  max-width: 1920px;
+  height: 300px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.keliauk-kartu-dezute {
+  padding: 50px;
+}
+
+.keliauk-kartu-foto {
+  width: 244.13px;
+  height: 30px;
+  padding-bottom: 10px;
+}
+
+.navigacijos {
+  padding-right: 200px;
+  padding-top: 30px;
+}
+
+.sekite-mus p {
+  font-style: "Plus Jakarta Sans", sans-serif;
+  width: 96px;
+  height: 23px;
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+}
+
+.navigacijos {
+  display: flex;
+  flex-direction: row;
+}
+
+.navigacijos-eilute h1,
+.navigacijos-eilute button {
+  display: flex;
+  flex-direction: column;
+  padding-right: 40px;
+  text-align: left;
+}
+
+.navigacijos-eilute h1 {
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+}
+
+.navigacijos-eilute button {
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+  background: none;
+  border: none;
+  outline: none;
+  padding-bottom: 20px;
+}
+
+.kontaktu-lentele h1 {
+  font-style: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+}
+
+.kontaktu-lentele p {
+  font-style: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+  line-height: 150%;
+}
+
+/* footeris-2 */
+.copyright {
+  background-color: #11224d;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1920px;
+  height: 100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .kontaktai-turinys {
+    flex-direction: column;
+    gap: 20px;
+    height: 1500px;
+  }
+
+  .visa-lentele1 {
+    display: block;
+  }
+
+  .kontaktu-skiltis-ir-rekvizitu,
+  .forma-konteineris {
+    width: 100%;
+  }
+
+  .footeris-visas {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .keliauk-kartu-dezute {
+    padding: 40px 20px;
+  }
+
+  .navigacijos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .copyright {
+    padding: 20px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .kontaktai-turinys {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .header-pilnas {
+    display: flex;
+    flex-direction: column;
+    height: 250px;
+    align-items: center;
+    justify-content: center;
+  }
+  .header-trys-mygtukai {
+    display: flex;
+    flex-direction: column;
+  }
+  .footeris-visas {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  .keliauk-kartu-dezute {
+    padding: 30px 20px;
+  }
+
+  .navigacijos {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .sekite-mus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .copyright {
+    padding: 20px 0;
+    text-align: center;
+  }
+}
